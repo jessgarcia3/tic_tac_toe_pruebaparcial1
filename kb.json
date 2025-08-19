@@ -1,0 +1,201 @@
+{
+  "_X_______": [
+    2
+  ],
+  "_XO_X____": [
+    3
+  ],
+  "____X____": [
+    3
+  ],
+  "X__OX____": [
+    7
+  ],
+  "_________": {
+    "moves": {
+      "0": {
+        "plays": 7,
+        "wins": 5
+      }
+    }
+  },
+  "XO_______": {
+    "moves": {
+      "2": {
+        "plays": 2,
+        "wins": 1
+      }
+    }
+  },
+  "XOX_O____": {
+    "moves": {
+      "7": {
+        "plays": 3,
+        "wins": 1
+      }
+    }
+  },
+  "XOX_O__XO": {
+    "moves": {
+      "3": {
+        "plays": 1,
+        "wins": 0
+      }
+    }
+  },
+  "XOXXO_OXO": {
+    "moves": {
+      "5": {
+        "plays": 1,
+        "wins": 0
+      }
+    }
+  },
+  "___OX___X": [
+    2
+  ],
+  "X________": {
+    "moves": {
+      "1": {
+        "plays": 2,
+        "wins": 0
+      }
+    }
+  },
+  "XO__X____": {
+    "moves": {
+      "2": {
+        "plays": 1,
+        "wins": 0
+      }
+    }
+  },
+  "X_O______": {
+    "moves": {
+      "4": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "X_O_X___O": {
+    "moves": {
+      "5": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "X_OOXX__O": {
+    "moves": {
+      "1": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XXOOXXO_O": {
+    "moves": {
+      "7": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "X__O_____": {
+    "moves": {
+      "1": {
+        "plays": 2,
+        "wins": 2
+      }
+    }
+  },
+  "XX_O__O__": {
+    "moves": {
+      "2": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XOXO_____": {
+    "moves": {
+      "4": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XOXOXO___": {
+    "moves": {
+      "6": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "X___O____": {
+    "moves": {
+      "2": {
+        "plays": 2,
+        "wins": 1
+      }
+    }
+  },
+  "XOXOO__X_": {
+    "moves": {
+      "5": {
+        "plays": 2,
+        "wins": 1
+      }
+    }
+  },
+  "XOXOOXOX_": {
+    "moves": {
+      "8": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XOXOOX_XO": {
+    "moves": {
+      "6": {
+        "plays": 1,
+        "wins": 0
+      }
+    }
+  },
+  "XO_X_____": {
+    "moves": {
+      "2": {
+        "plays": 1,
+        "wins": 0
+      }
+    }
+  },
+  "XXOO_____": {
+    "moves": {
+      "4": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XXOOX_O__": {
+    "moves": {
+      "5": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  },
+  "XXOOXXOO_": {
+    "moves": {
+      "8": {
+        "plays": 1,
+        "wins": 1
+      }
+    }
+  }
+}

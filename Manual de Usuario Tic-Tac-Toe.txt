@@ -1,0 +1,63 @@
+Manual de Usuario: Tic-Tac-Toe con Base de Conocimiento Adaptativa
+
+1. Requisitos Previos
+
+Python 3.6 o superior
+
+Archivos en el mismo directorio:
+
+tic_tac_toe.py (código fuente del juego)
+
+kb.json (base de conocimiento; puede crearse vacío: {})
+
+stats.json (estadísticas globales; puede crearse vacío: {"wins":0,"losses":0,"draws":0,"games":0})
+
+2. Cómo Ejecutar el Programa
+
+3. Abre una terminal en la carpeta que contiene tic_tac_toe.py.
+
+4. Ejecuta el comando: python tic_tac_toe.py
+
+5. Sigue las instrucciones en pantalla:
+
+El programa indicará quién comienza (máquina o usuario).
+
+Cuando sea tu turno, ingresa un número del 1 al 9 para colocar tu ficha.
+
+Al terminar cada partida se mostrarán las estadísticas globales.
+
+Podrás elegir jugar de nuevo o salir.
+
+6. Estructura de la Base de Conocimiento (kb.json)
+
+La base de conocimiento almacena, para cada estado del tablero, información sobre las jugadas que hizo la máquina y su eficacia.
+
+6.1 Clave de Estado Cada estado es una cadena de 9 caracteres:
+
+‘_’ casilla vacía
+
+‘X’ ficha de la máquina
+
+‘O’ ficha del usuario
+
+Ejemplo: X_O__X___ Significa que hay una X en la casilla 1, una O en la 3 y otra X en la 5 (el resto vacías).
+
+6.2 Valor Asociado Formato moderno: { "moves": { "posición": { "plays": <veces que se jugó aquí>, "wins": <veces que esa jugada llevó a victoria> }, … } }
+
+“posición” es un índice de 0 a 8 (casillas 1–9).
+
+“plays” cuenta cuántas veces la máquina eligió esa jugada.
+
+“wins” cuántas de esas veces la máquina ganó.
+
+Formato legacy (versiones antiguas): "_X_______": [2] Indica que en el estado _X_______ la máquina recomendaba jugada en la casilla índice 2.
+
+7. Ejemplos de Entradas en kb.json
+
+Estado: "_________" Formato: moderno Jugada: 0 plays: 6 wins: 4 Interpretación: En tablero vacío, la máquina abrió por la casilla 1 (índice 0) 6 veces y ganó 4 de ellas.
+
+Estado: "XOX_O____" Formato: moderno Jugada: 7 plays: 3 wins: 1 Interpretación: Tras X en 1, O en 2, X en 3 y casilla 5 libre, jugó en la 8 tres veces y ganó una.
+
+Estado: "_X_______" Formato: legacy Jugada: 2 plays: n/a wins: n/a Interpretación: Versión antigua: recomendaba poner X en la casilla 3 (índice 2).
+
+Con este manual tienes todo lo necesario para ejecutar el juego, entender cómo evoluciona la inteligencia de la máquina y explorar las jugadas que va almacenando. ¡Disfruta entrenando y desafiando a tu oponente adaptativo!
